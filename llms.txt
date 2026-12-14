@@ -15,12 +15,16 @@ Chaque recette détaille les ingrédients, les étapes, les temps de préparatio
 ## Pages
 
 - [Accueil](https://selsucreetsoleil.fr/) : présentation du blog et dernières recettes.
-- [Recettes & blog](https://selsucreetsoleil.fr/blog.html) : les 71 recettes, classées par catégorie.
+- [Recettes & blog](https://selsucreetsoleil.fr/blog.html) : les 89 recettes, classées par catégorie.
 - [À propos](https://selsucreetsoleil.fr/a-propos.html) : qui est Laurie et ce qui guide ses recettes.
 - [Contact](https://selsucreetsoleil.fr/contact.html) : pour écrire à Laurie.
 
 ## Recettes — Sunday Mood
 
+- [Granola de Noël](https://selsucreetsoleil.fr/recettes/granola-de-noel.html) : Flocons d'avoine, noisettes, amandes, miel et épices : un granola doré, cassé en gros morceaux, pour le petit-déjeuner, le goûter ou à offrir dans un joli bocal.
+- [Moelleux à la noisette & pâte à tartiner](https://selsucreetsoleil.fr/recettes/moelleux-noisette-pate-a-tartiner.html) : Un gâteau ultra moelleux à la noisette, de la pâte à tartiner et quelques noisettes concassées pour le croquant : le goûter du dimanche comme on l’aime !
+- [Roulés feuilletés aux pommes & à la cannelle](https://selsucreetsoleil.fr/recettes/roules-feuilletes-pommes-cannelle.html) : De jolies spirales dorées, une garniture fondante à la pomme et ce petit goût de cannelle qui rappelle les goûters d’automne : une recette toute simple, parfaite avec un café ou pour un brunch dominical.
+- [Le gâteau aux pommes sans prise de tête](https://selsucreetsoleil.fr/recettes/gateau-aux-pommes-pot-de-yaourt.html) : Un gâteau aux pommes tout simple, avec un pot de yaourt comme mesure. Pas de pesée, pas de chichi, juste un gâteau moelleux à partager au goûter.
 - [Brownie chocolat & noix de pécan](https://selsucreetsoleil.fr/recettes/brownie-chocolat-noix-de-pecan.html) : Un brownie bien fondant, ultra chocolaté, avec des noix de pécan grossièrement concassées pour le petit croquant qui va bien
 - [Tarte rustique aux nectarines](https://selsucreetsoleil.fr/recettes/tarte-rustique-nectarines.html) : Une pâte maison toute simple, des nectarines fondantes et caramélisées, un bord replié à la main : la tarte du dimanche qui sent bon l'été, sans chichi.
 - [Gâteau coco banane](https://selsucreetsoleil.fr/recettes/gateau-coco-banane.html) : Deux pâtes superposées, des rondelles de banane entre les deux et une touche de rhum : un gâteau coco-banane qui sent encore les vacances, encore meilleur le lendemain.
@@ -39,6 +43,13 @@ Chaque recette détaille les ingrédients, les étapes, les temps de préparatio
 
 ## Recettes — Salé
 
+- [Effiloché de canard confit au vin rouge, écrasé de pommes de terre](https://selsucreetsoleil.fr/recettes/effiloche-canard-confit-vin-rouge.html) : Un plat généreux et réconfortant, avec un canard confit fondant, des échalotes doucement revenues et une sauce au vin rouge, le tout déposé sur un écrasé de pommes de terre à l’huile d’olive.
+- [Saint-Jacques snackées, purée de panais & clémentines dorées](https://selsucreetsoleil.fr/recettes/saint-jacques-puree-panais-clementines.html) : Des noix de Saint-Jacques juste dorées au cœur nacré, une purée de panais bien lisse parfumée à la clémentine et des quartiers de clémentine passés au beurre.
+- [Pot-au-feu](https://selsucreetsoleil.fr/recettes/pot-au-feu.html) : Un bon pot-au-feu, c’est le genre de plat qui mijote doucement, embaume la maison et nous ramène directement aux repas de famille.
+- [La viande en sauce de Mémé](https://selsucreetsoleil.fr/recettes/viande-en-sauce-de-meme.html) : Du bœuf mijoté longuement dans un coulis de tomate, avec de l’ail et du persil frais : la viande en sauce de Mémé, à servir bien chaude avec une purée maison.
+- [Roulé de filet mignon à l’italienne](https://selsucreetsoleil.fr/recettes/roule-filet-mignon-italienne.html) : Un filet mignon de porc garni de pesto, de jambon cru, de tomates séchées et de parmesan, roulé, doré à la poêle et servi sur une polenta crémeuse avec un beurre parfumé.
+- [Velouté de butternut rôtie, jambon cru croustillant & graines de courge](https://selsucreetsoleil.fr/recettes/veloute-butternut-rotie-jambon-cru.html) : Une soupe d’automne généreuse et réconfortante, où les légumes rôtis au four révèlent toute leur douceur. Et pour la gourmandise, quelques croûtons dorés, du jambon cru grillé et des graines de courge.
+- [Pâtes crémeuses aux champignons, comté & jambon de volaille](https://selsucreetsoleil.fr/recettes/pates-cremeuses-champignons-comte.html) : Une sauce bien crémeuse, des champignons fondants, du comté qui enrobe les pâtes et quelques lamelles de jambon de volaille : un plat simple, généreux et réconfortant comme on les aime à la maison.
 - [Tarte courgette, pesto verde & burrata](https://selsucreetsoleil.fr/recettes/tarte-courgette-pesto-burrata.html) : Le genre de recette simple qu’on fait une fois… puis tout l’été
 - [Gigot d'agneau de Pâques](https://selsucreetsoleil.fr/recettes/gigot-agneau-paques.html) : Le plat des grandes tablées : un gigot cuit tout doucement pendant des heures, arrosé de son jus, jusqu'à devenir ultra fondant, presque confit.
 - [Boulettes de cabillaud aux épices, sauce tomate & polenta](https://selsucreetsoleil.fr/recettes/boulettes-cabillaud-epices-polenta.html) : Des boulettes de poisson moelleuses et parfumées, mijotées dans une sauce tomate et accompagnées d’une bonne polenta crémeuse. Un plat tout simple qui change un peu des boulettes classiques !
@@ -66,6 +77,9 @@ Chaque recette détaille les ingrédients, les étapes, les temps de préparatio
 
 ## Recettes — Sucré
 
+- [Crème ricotta, mangue & passion](https://selsucreetsoleil.fr/recettes/creme-ricotta-mangue-passion.html) : Un petit dessert tout en douceur et en fraîcheur : une crème légère à la ricotta et à la mangue, des dés de mangue fraîche et la pulpe des fruits de la passion.
+- [Amaretti moelleux aux amandes](https://selsucreetsoleil.fr/recettes/amaretti-moelleux-amandes.html) : De jolis petits biscuits italiens, légèrement croustillants à l’extérieur et délicieusement moelleux à l’intérieur, avec ce bon goût d’amande : difficile de s’arrêter !
+- [Cookies pécan & vanille](https://selsucreetsoleil.fr/recettes/cookies-pecan-vanille.html) : Des cookies généreux, au bon goût de beurre, de vanille et de noix de pécan, avec ce petit côté croustillant à l’extérieur et moelleux à cœur qu’on aime tant !
 - [Cake compote de pommes, beurre de cacahuète & chocolat](https://selsucreetsoleil.fr/recettes/cake-compote-pommes-beurre-cacahuete-chocolat.html) : Un cake gourmand et tout simple : de la compote de pommes pour le moelleux, du beurre de cacahuète pour la gourmandise et des morceaux de chocolat pour finir le tout.
 - [Liégeois vanille maison](https://selsucreetsoleil.fr/recettes/liegeois-vanille-maison.html) : Une petite douceur toute simple, ultra crémeuse et tellement meilleure faite maison : une crème à la vanille infusée, et une touche de chantilly au moment de servir.
 - [Assiette gourmande brousse, fruits & pistaches](https://selsucreetsoleil.fr/recettes/assiette-brousse-fruits-pistaches.html) : De la brousse à peine écrasée, un filet de miel, du zeste de citron, les fruits du moment et des pistaches pour le croquant : le goûter provençal par excellence, prêt en dix minutes.
@@ -86,6 +100,8 @@ Chaque recette détaille les ingrédients, les étapes, les temps de préparatio
 
 ## Recettes — Apéro & entrées
 
+- [Couronne feuilletée au saumon fumé & chantilly salée](https://selsucreetsoleil.fr/recettes/couronne-feuilletee-saumon-fume-chantilly-salee.html) : Une jolie couronne à déposer sur la table des fêtes : croustillante, légère et généreusement garnie, elle fera une superbe entrée ou un joli centre de table à partager.
+- [Camembert rôti au miel, ail et origan](https://selsucreetsoleil.fr/recettes/camembert-roti-miel-ail-origan.html) : Un camembert rôti, bien coulant, relevé d’ail, de piment et d’origan, avec une touche de miel… et des croûtons dorés pour venir tremper dedans.
 - [Crème feta & pistaches](https://selsucreetsoleil.fr/recettes/creme-feta-pistaches.html) : Une tartinade ultra fraîche, prête en 5 minutes. À servir avec du pain grillé, des crudités….
 - [Apéro Méditerranée : tartinade olives, tomates séchées & pignons](https://selsucreetsoleil.fr/recettes/apero-mediterranee-tartinade-olives.html) : Olives vertes, tomates séchées, échalote, câpres, pignons et herbes fraîches hachés et enrobés d'huile d'olive et de balsamique : à servir sur du pain grillé pour l'apéro.
 - [Wraps apéro roulés (2 versions)](https://selsucreetsoleil.fr/recettes/wraps-apero-roules.html) : Des wraps tartinés de fromage frais, garnis de jambon ou de tranches végétales aux pois chiches, roulés serrés et coupés façon makis : des bouchées fraîches, rapides et déclinables à l'infini.
@@ -93,6 +109,8 @@ Chaque recette détaille les ingrédients, les étapes, les temps de préparatio
 
 ## Recettes — Brunch
 
+- [Œufs Bénédicte à l’avocat, bacon & sauce hollandaise](https://selsucreetsoleil.fr/recettes/oeufs-benedicte-avocat-bacon-hollandaise.html) : Des muffins anglais toastés, de l’avocat, du bacon doré, un œuf poché et une sauce hollandaise maison : les œufs Bénédicte du brunch du dimanche.
+- [Le sandwich brunch aux œufs, bacon & mimolette](https://selsucreetsoleil.fr/recettes/sandwich-brunch-oeufs-bacon-mimolette.html) : Un sandwich ultra gourmand, croustillant à l’extérieur et fondant à l’intérieur : le genre de recette express qui transforme un simple petit-déjeuner en vrai brunch !
 - [Œufs brouillés crémeux](https://selsucreetsoleil.fr/recettes/oeufs-brouilles-cremeux.html) : Cinq œufs, un peu de lait, une noisette de beurre et un petit mouvement de spatule qui change tout : des œufs brouillés souples, fondants et crémeux pour un brunch tout doux.
 - [Pancakes au yaourt](https://selsucreetsoleil.fr/recettes/pancakes-au-yaourt.html) : Une petite recette toute simple pour des pancakes moelleux, parfaits pour un petit-déjeuner ou un goûter gourmand
 - [Sandwich saumon, avocat & œuf mollet](https://selsucreetsoleil.fr/recettes/sandwich-saumon-avocat-oeuf-mollet.html) : Un sandwich généreux, frais et ultra gourmand, parfait pour un déjeuner rapide
