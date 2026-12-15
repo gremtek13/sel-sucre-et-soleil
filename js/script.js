@@ -87,6 +87,57 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Mode cuisine : garder l'écran allumé pendant qu'on suit une recette
+  const facts = document.querySelector('.recipe-hero .recipe-facts');
+  if (facts && 'wakeLock' in navigator) {
+    const KEY = 'sss-ecran-allume';
+    let lock = null;
+    let wanted = false;
+    try { wanted = localStorage.getItem(KEY) === '1'; } catch (e) {}
+
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'wake-toggle';
+    btn.setAttribute('role', 'switch');
+    btn.innerHTML =
+      '<span class="wake-knob" aria-hidden="true"></span>' +
+      '<span class="wake-text"><strong>Garder l\'écran allumé</strong>' +
+      '<small>Pratique quand on a les mains dans la farine</small></span>';
+    const anchor = facts.parentElement.querySelector('.muted') || facts;
+    anchor.insertAdjacentElement('afterend', btn);
+
+    const render = () => {
+      btn.setAttribute('aria-checked', String(wanted));
+      btn.classList.toggle('on', wanted);
+    };
+    const acquire = async () => {
+      if (!wanted || lock || document.visibilityState !== 'visible') return;
+      try {
+        lock = await navigator.wakeLock.request('screen');
+        lock.addEventListener('release', () => { lock = null; });
+      } catch (e) {
+        lock = null; // refusé (batterie faible, pas encore d'interaction) : on réessaiera
+      }
+    };
+    const release = () => {
+      if (lock) { lock.release().catch(() => {}); lock = null; }
+    };
+
+    btn.addEventListener('click', () => {
+      wanted = !wanted;
+      try { localStorage.setItem(KEY, wanted ? '1' : '0'); } catch (e) {}
+      render();
+      if (wanted) acquire(); else release();
+    });
+    // Le navigateur relâche le verrou quand on quitte l'onglet : on le reprend au retour
+    document.addEventListener('visibilitychange', acquire);
+    // Si le choix mémorisé n'a pas pu s'appliquer au chargement, on réessaie au premier geste
+    document.addEventListener('pointerdown', acquire, { passive: true });
+
+    render();
+    acquire();
+  }
+
   // Année du footer
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
